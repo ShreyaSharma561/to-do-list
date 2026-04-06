@@ -4,11 +4,7 @@ A simple and clean To-Do List web application built with vanilla HTML, CSS, and 
 
 ## 🚀 Live Demo
 
-> *(Add your GitHub Pages or hosted link here)*
-
-## 📸 Preview
-
-> *(Add a screenshot of your app here)*
+> https://todo-listsadder.netlify.app/
 
 ## 🛠️ Built With
 
