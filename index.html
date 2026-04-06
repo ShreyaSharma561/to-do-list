@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="todostyle.css" />
+  <title>To-Do List</title>
+</head>
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Accessible Todo App — Single Page</title>
+  <link rel="stylesheet" href="todostyle.css">
+</head>
+
+<body>
+  <div class="app">
+    <header>
+      <h1>Todo App</h1>
+      <div class="controls">
+        <label for="search" class="visually-hidden">Search todos</label>
+        <input id="search" type="search" placeholder="Search title or description" aria-label="Search todos">
+      </div>
+    </header>
+
+    <section class="card">
+      <form id="addForm" class="add" aria-label="Add todo">
+        <input id="titleInput" type="text" placeholder="Add todo title" required aria-required="true">
+        <input id="dueInput" type="date" aria-label="Due date (optional)">
+
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="meta">
+        <div>
+          <label for="filterSelect">Filter</label>
+          <select id="filterSelect" aria-label="Filter todos">
+            <option value="all">All</option>
+            <option value="active">Active</option>
+            <option value="completed">Completed</option>
+          </select>
+        </div>
+        <div>
+          <label for="sortSelect">Sort</label>
+          <select id="sortSelect" aria-label="Sort todos">
+            <option value="created_desc">Created (new → old)</option>
+            <option value="created_asc">Created (old → new)</option>
+            <option value="due_asc">Due date (nearest first)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="counts" id="counts">Loading...</div>
+    </section>
+
+    <main class="main-tasks" aria-live="polite">
+      <ul class="todo-list card" id="todoList" role="list"></ul>
+    </main>
+
+    <dialog id="editDialog" aria-labelledby="editTitle">
+      <div class="dialog-card">
+        <h2 id="editTitle">Edit Todo</h2>
+        <form id="editForm">
+          <div class="form-row">
+            <input id="editTitleInput" required>
+            <input id="editDueInput" type="date">
+          </div>
+          <div class="form-row">
+            <textarea id="editDesc" rows="4" placeholder="Description (optional)"
+              style="visibility: hidden;"></textarea>
+          </div>
+          <div style="display:flex;gap:8px;justify-content:flex-end">
+            <button type="button" id="cancelEdit">Cancel</button>
+            <button type="submit">Save</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
+
+
+</html>

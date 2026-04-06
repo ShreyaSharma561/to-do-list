@@ -1,0 +1,207 @@
+:root {
+    --bg: #f7f7fb;
+    --card: #fff;
+    --muted: #666;
+    --accent: #2563eb;
+    --danger: #ef4444
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+    line-height: 1.4;
+    background: var(--bg);
+    margin: 0;
+    padding: 24px;
+    color: #111
+}
+
+.app {
+    max-width: 900px;
+    margin: 0 auto
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px
+}
+
+h1 {
+    font-size: 1.25rem;
+    margin: 0
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+.card {
+    background: antiquewhite;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 8px 17px 27px rgb(241 172 196);
+}
+
+form.add {
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+form.add input[type="text"] {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ddd
+}
+
+form.add button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 0;
+    background: var(--accent);
+    color: #fff
+}
+
+.meta {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap
+}
+
+.meta select,
+.meta input[type="date"],
+.meta input[type="search"] {
+    padding: 6px;
+    border-radius: 8px;
+    border: 1px solid #ddd
+}
+
+.counts {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 0.9rem
+}
+
+ul.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+    display: grid;
+    gap: 8px
+}
+
+li.todo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #eee
+}
+
+.todo .main {
+    flex: 1;
+    min-width: 0
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.title h3 {
+    margin: 0;
+    font-size: 1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 0.9rem
+}
+
+.actions {
+    display: flex;
+    gap: 6px
+}
+
+button.icon {
+    background: #f1f5f9;
+    border: 0;
+    padding: 6px;
+    border-radius: 8px
+}
+
+.completed h3 {
+    text-decoration: line-through;
+    opacity: 0.6
+}
+
+.due {
+    font-weight: 600
+}
+
+.small {
+    font-size: 0.85rem
+}
+
+/* Empty state */
+.empty {
+    padding: 18px;
+    text-align: center;
+    color: var(--muted)
+}
+
+/* Dialog styles better for browsers without styling */
+dialog {
+    border: 0;
+    border-radius: 10px;
+    padding: 0
+}
+
+dialog .dialog-card {
+    padding: 16px
+}
+
+.form-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px
+}
+
+.form-row input,
+.form-row textarea {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ddd
+}
+
+.danger {
+    background: var(--danger);
+    color: #fff
+}
+
+@media (max-width:600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px
+    }
+}
+
+li input[type="checkbox"]:checked {
+    background-color: pink;
+}
